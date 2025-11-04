@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oteganice</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  />
+  
+  
+  <style>
+    .video-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    padding-bottom: 50px;
+    position: absolute;
+    
+    
+    }
+
+
+    .custom-navbar {
+      border-radius: 15px;
+      background-color: rgba(0, 0, 0, 0.7); 
+      margin: 20px 120px;
+      padding: 25px;
+      display: flex;
+      justify-content: space-evenly;
+      backdrop-filter: blur(10px);
+    white-space: nowrap;
+    margin-bottom: 100px;
+    margin-left:100px ;
+    margin-right: 100px;
+    }
+
+    .img {
+      margin-bottom: 30px;
+    }
+
+    
+    .nav-link {
+      color: whitesmoke;
+      margin-top: 10px;
+      margin-right: 13px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: wheat;
+    background-color: goldenrod;
+    border-color: chocolate;
+  }
+
+    
+    .custom-cta {
+      background-color: bisque;
+      border-radius: 20px;
+      margin-right: 30px;
+      padding: 10px 20px;
+      white-space: nowrap;
+      color: white;
+      font-size: medium;
+      transition: background-color 0.3s ease;
+      border-color: chocolate;
+      
+}
+
+    .custom-cta:hover {
+      background-color: bisque;
+      color: black;
+    border-color:chocolate ;
+    
+    }
+
+    
+    .body {
+      color: white;
+      min-height: 100vh;
+      background: transparent;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .content {
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    .content b {
+      font-size: 3rem;
+      color: bisque;
+      text-shadow: 2px 2px 10px black;
+        
+    
+    }
+
+    .content a {
+      font-size: 1.2rem;
+      color: white;
+    padding: 20px;
+        border: 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+    }
+  
+  
+  
+  
+  
+  
+  
+.about-section {
+      
+      background-color: white;
+      margin-top: 100px;
+      text-align: center;
+      
+    }
+
+    .about-section h5 {
+      color: black;
+      margin-bottom: 20px;
+    padding-top: 100px;
+    ;
+  
+  }
+
+    .about-section p {
+      
+    
+      
+    text-align: center;
+    padding-bottom: 15px;
+    align-items: center;
+      justify-content: center;
+  font-size: 18px;
+  flex-direction: column;
+     color: black;   
+display: flex;
+   
+    }
+
+    .about-section h1{
+      color: bisque;
+
+
+    }
+  .container-1{
+padding-top: 400px;
+
+
+
+  }
+
+ .ft{
+text-align: left;
+justify-content: center;
+ padding-left: 100px;
+color: goldenrod;
+padding-bottom: 44px;
+
+}   
+.btn-2{
+
+
+text-align: right;
+justify-content: center;
+color: goldenrod;
+margin-left: 1000px;
+border: 1000px;
+border-radius: 30px;
+background-color: bisque;
+padding: 30px;
+font-family: 'Gill Sans', 'Gill Sans MT';
+
+
+}   
+.btn-see:hover{
+border: 20px;
+border-radius: 20px;
+background-color: bisque;
+}
+   
+ .btn-see {
+      background-color: black;
+      border: none;
+      border-radius: 20px;
+      
+      font-size: 19px;
+      font-weight: 10%;
+      color: #fff;
+      
+      display: inline-block;
+      text-decoration: none;
+      justify-content: center;
+      white-space: nowrap;
+      margin-top: 9%;
+      height: 50px;
+      border-right-width: 10px;
+    text-align: center;
+    display: flex;
+    text-align: center;
+    position: relative;  
+    
+    max-width: 130px;
+  
+  } 
+  .full-text{
+text-align: start;
+padding-left: 40px;
+ 
+}
+.card-tittle{
+
+margin-top: 40px;
+color: black;
+text-decoration: underline;
+font-size: large;
+padding-right: 20px;
+}  
+ .card-boddy{
+background-color: black;
+color: bisque;
+ margin-top: 100px;
+padding-left: 90px;
+
+} 
+ 
+.card-tittlle{
+
+
+color: bisque;
+}
+  
+.card-img-top{
+border: 20px;
+  border-radius: 75px;
+padding-left: 30px;
+padding-right: 30px;
+padding-top: 20px;
+height: 40%;
+
+}  
+  
+  </style>
+</head>
+
+<body>
+  
+
+  
+  <video class="video-background" autoplay muted loop>
+    <source src="c:\Users\otega\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\44A59C1D9FF9B07E68CCF0903D4806D5\WhatsApp Video 2025-10-27 at 17.37.17_7dca544b.mp4" type="video/mp4" />
+    
+    
+  </video>
+
+  
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img
+          class="img"
+          src="https://nevadaluxuryhomes.ng/logo_main.png"
+          alt="Logo"
+          width="200"
+        />
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#" style="color: bisque;">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Our Project</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">How To Buy</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact Us</a>
+          </li>
+        </ul>
+        <a href="#" class="btn custom-cta"><h6>Download Our Brochure Here</h6></a>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div class="content">
+    <b>Discover the Perfect Blend of Luxury and Comfort</b>
+    <a href="#" class="a btn custom-cta"><h6>CLICK HERE TO SEE HOW <br>TO  INVEST IN ANY OF OUR CONDOS TODAY</h6></a>
+  </div>
+
+
+  <section class="about-section">
+    <h5>Welcome to Navda</h5>
+    <h1>Nevada Luxury Homes Limited</h1>
+    
+    <p>
+    <br> Nevada Luxury Homes is a premier real estate development company in Nigeria, specializing in luxury homes, townhouses, <br> and modernapartments. Since our incorporation in 2018,  we have remained committed to deliveringb  sustainable housing solutions <br> that  meet the growing demand for high-quality  residential real estate. 
+
+    </p>
+    <p>
+      With a solid reputation for fast project delivery, exceptional architectural design, and world-class construction  quality, <br> we continue to set the standard in property development. Our hallmark is integrity — building homes that are not only stylish <br> and contemporary but also enduring and structurally sound.
+
+    </p>
+    <p>
+      Discover exquisite, professionally built residences designed for opulent living. Explore the finest in luxury real estate, complete <br> with top-tier amenities, prime locations, and unmatched craftsmanship. Create a lasting legacy with Nevada Luxury Homes — the future <br> of premium real estate in Nigeria. Welcome to the pinnacle of luxury. Welcome home.
+    </p>
+  </section>
+
+  <section class="text-section">
+
+<div class="container text-center pb-5">
+        <div class="row align-items-end">
+          <div class="col-md-4 mb-5">
+            <i style="color:bisque; font-size: 80px;" class="bi bi-bank"></i><br><br>
+            <h3>Contemporary Design</h3>
+          <p>our homes are the epitome of modern architecture — a seamless blend of style, function, and innovation. From bold aesthetics to practical layouts, every detail in our contemporary homes is crafted to inspire.</p><br>
+          </div>
+          <div class="col-md-4 mb-5">
+            <i  style="color: bisque;font-size: 80px;" class="bi bi-prescription"></i><br><br>
+            <h3>Robust Investment Returns</h3>
+          <p>Investing in our real estate projects ensures stable growth and attractive returns. Our proven strategies and market insights deliver high-yield real estate investments that consistently outperform expectations.</p><br>
+          </div>
+          <div class="col-md-4 mb-5">
+            <i style="color: bisque;font-size: 80px;"class="bi bi-person-raised-hand"></i><br><br>
+            <h3>Trustworthy Ally</h3>
+          <p>As one of the most trusted real estate developers in Nigeria, our core values are transparency, reliability, and integrity. We build strong relationships with clients and investors through consistent excellence and professionalism.</p><br>
+          
+        </div>
+        </div>
+      </div>
+      
+      <div>
+          <a href="#" class="btn-2">View All Project →</a>
+        
+          <h1 class="ft">Featured Project</h1>
+        </div>
+        <section class="text-section">
+        </div>
+        </div>
+      </div>
+      <section class="text-section"> 
+      
+  
+  
+  <div class="container text-center mt-5">
+    <div class="row align-items-center">
+      <div class="col-md-4 mb-5">
+        <img src="https://nevadaluxuryhomes.ng/images/project_images/6.jpg" class="img-fluid rounded" alt="Left" height="100px">
+      <div class="card-body">
+        <div class="full-text">
+        <h5 class="card-tittle">Sold</h5>
+      <p> Megamound Estate, Tkota</p>
+        <p>Lekki Phase1</p>
+      <h3>LUXE COURT</h3>
+    <i class="bi bi-box-seam" style="color: black;">5bed room fully detached duplex</i>
+      <a href="#" class="btn-see">See Details</a><br>
+    </div>
+    </div>
+    </div>
+      <div class="col-md-4 mb-5">
+        <img src="https://nevadaluxuryhomes.ng/images/project_images/luther.jpg" class="img-fluid rounded" alt="center" hight="100px">
+      <div class="card-body">
+        <div class="full-text">
+        <h5 class="card-tittle">Sold</h5>
+      <p> Megamound Estate, Tkota</p>
+        <p>Lekki Phase1</p>
+      <h3>LUXE COURT</h3>
+    <i class="bi bi-box-seam" style="color: black;">5bed room fully detached duplex</i>
+      <a href="#" class="btn-see">See Details</a><br>
+    </div>
+    </div>
+    </div>
+      <div class="col-md-4 mb-5">
+        <img src="https://nevadaluxuryhomes.ng/images/project_images/6.jpg" class="img-fluid rounded" alt="Right">
+      <div class="card-body">
+        <div class="full-text">
+        <h5 class="card-tittle">Sold</h5>
+      <p> Megamound Estate, Tkota</p>
+        <p>Lekki Phase1</p>
+      <h3>LUXE COURT</h3>
+    <i class="bi bi-box-seam" style="color: black;">5bed room fully detached duplex</i>
+      <a href="#" class="btn-see">See Details</a><br>
+    </div>
+    </div>
+    </div>
+    </div>
+  </div>
+
+  <section class="background">
+  <div class="card-boddy">
+        <div class="full-text">
+        <h6 class="card-tittlle" style="padding-top: 30px;">From the CEO/MD</h6>
+          <h2 style="padding-top: 30px;">THE FUTURE OF NEVADA  LUXURY HOMES IS MORE THAN <br> JUST BRICKS AND MORTAR <i class="bi bi-paypal" style="padding-left: 500px;padding-top: 100px;font-size: 100px;margin-top: 100px;color: bisque;"></i> </h2>
+          
+          <h5 style="font-size: 20px; padding-top: 30px;">“it's about creating innovative concepts and new opportunities that continuously improve the lives of our <br> customers. We do not only offer our clients a home to live in but new ways of lifestyle to explore.</h5>
+          
+          <p style="padding-top: 20px; padding-bottom: 20px;"> --> Aaron Irabor</p>
+  </div>
+  </div>
+  </section>
+  
+  <section class="container py-5">
+  <div class="row text-center">
+    
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark text-white border-0 shadow-lg">
+        <img src="https://nevadaluxuryhomes.ng/images/pr.JPG" class="card-img-top" alt="Luxury Home Left">
+        <div class="card-body">
+          <i class="bi bi-house-door" style="font-size: 40px; color: bisque;"></i>
+          <h5 class="card-title mt-3" style="color: bisque;">Our Properties</h5>
+          <p class="card-text">Experience refined comfort and modern design with our premium duplex homes built for elegance and durability. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet fuga dolor modi alias. Sed ex voluptates nostrum distinctio of</p>
+          
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark text-white border-0 shadow-lg">
+        <img src="https://nevadaluxuryhomes.ng/images/pr.JPG" class="card-img-top" alt="Luxury Home Center">
+        <div class="card-body">
+          <i class="bi bi-building" style="font-size: 40px; color: bisque;"></i>
+          <h5 class="card-title mt-3" style="color: bisque;">Fliexibelity </h5>
+          <p class="card-text">Experience refined comfort and modern design with our premium duplex homes built for elegance and durability. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet fuga dolor modi alias. Sed ex voluptates nostrum distinctio of</p>
+        
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark text-white border-0 shadow-lg">
+        <img src="https://nevadaluxuryhomes.ng/images/pr.JPG" class="card-img-top" alt="Luxury Home Right">
+        <div class="card-body">
+          <i class="bi bi-geo-alt" style="font-size: 40px; color: bisque;"></i>
+          <h5 class="card-title mt-3" style="color: bisque;">Prime Locations</h5>
+          <p class="card-text">Experience refined comfort and modern design with our premium duplex homes built for elegance and durability. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet fuga dolor modi alias. Sed ex voluptates nostrum distinctio of </p>
+        
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+</body>
+</html>
